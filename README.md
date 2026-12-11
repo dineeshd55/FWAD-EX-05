@@ -29,7 +29,8 @@ Publish the website in Localhost.
 ## PROGRAM:
 
 ### `index.html`
-```html
+```
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -101,7 +102,7 @@ Publish the website in Localhost.
   </div>
 </body>
 </html>
-```
+
 
 ### `menu.html`
 ```html
@@ -217,10 +218,10 @@ Publish the website in Localhost.
   </div>
 </body>
 </html>
-```
+
 
 ### `administration.html`
-```html
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -286,10 +287,9 @@ Publish the website in Localhost.
   </div>
 </body>
 </html>
-```
 
 ### `contact.html`
-```html
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -366,10 +366,10 @@ Publish the website in Localhost.
   </div>
 </body>
 </html>
-```
+
 
 ### `style.css`
-```css
+css
 /* Basic styles for Little Lemon website */
 
 * {
@@ -785,9 +785,13 @@ body {
 ## OUTPUT:
 
 - **Home Page (`index.html`)**: Displays the Little Lemon Cafe header, navigation bar, coffee-themed hero banner with a call-to-action button, and three feature cards (Cafe Menu, Book a Table, and Opening Hours).
+![alt text](Home.png)
 - **Menu Page (`menu.html`)**: Displays Coffee & Tea (Signature Latte, Masala Chai) and Bakery & Desserts (Butter Croissant, Chocolate Chip Cookies, Classic Pancakes, Red Velvet Cake) with local item photos and prices.
+![alt text](Menu.png)
 - **Administration Page (`administration.html`)**: Displays the three team members (MS Dhoni, Suriya, and Vijay) with portrait photos, roles, and departments.
+![alt text](Administration.png)
 - **Contact Page (`contact.html`)**: Displays the cafe address, phone number, email, opening hours, cafe interior photo, and reservation call-to-action.
+![alt text](<Contact info.png>)
 
 ## RESULT:
 The program for designing a static Restaurant website using HTML and CSS is completed successfully.
